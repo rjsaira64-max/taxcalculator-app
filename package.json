@@ -1,0 +1,16 @@
+{
+  "name": "tax-calculator",
+  "version": "1.0.0",
+  "description": "A simple web-based Tax Calculator application",
+  "main": "index.html",
+  "scripts": {
+    "test": "jasmine",
+    "start": "http-server -p 8080"
+  },
+  "devDependencies": {
+    "jasmine": "^5.1.0"
+  },
+  "dependencies": {
+    "http-server": "^14.1.1"
+  }
+}
